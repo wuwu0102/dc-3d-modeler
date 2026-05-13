@@ -1,2 +1,5 @@
 ezdxf
 ifcopenshell
+numpy
+trimesh
+pytest
